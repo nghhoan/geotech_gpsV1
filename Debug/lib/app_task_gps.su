@@ -1,0 +1,2 @@
+../lib/app_task_gps.c:17:6:app_gps_task_init	4	static
+../lib/app_task_gps.c:21:6:app_gps_task_loop	720	static

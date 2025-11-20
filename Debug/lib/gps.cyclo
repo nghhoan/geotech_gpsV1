@@ -1,0 +1,14 @@
+../lib/gps.c:30:5:isValidNMEA	2
+../lib/gps.c:39:5:isChecksumInString	2
+../lib/gps.c:48:7:AddressOfCheckSumSign	2
+../lib/gps.c:57:14:getChecksum	4
+../lib/gps.c:70:14:isLengValid	2
+../lib/gps.c:79:9:calChecksum	4
+../lib/gps.c:92:12:validateTime	4
+../lib/gps.c:94:12:validateLat	6
+../lib/gps.c:99:12:validateLon	6
+../lib/gps.c:106:5:parsing	4
+../lib/gps.c:123:14:timeProcessing	3
+../lib/gps.c:137:14:latProcessing	6
+../lib/gps.c:153:14:lonProcessing	6
+../lib/gps.c:167:14:dateProcessing	3

@@ -1,0 +1,8 @@
+../lib/dal_gps.c:26:6:initUART	1
+../lib/dal_gps.c:33:6:readUART	3
+../lib/dal_gps.c:43:6:writeUART	1
+../lib/dal_gps.c:48:14:queueLengthUART	2
+../lib/dal_gps.c:53:6:HAL_UART_RxCpltCallback	3
+../lib/dal_gps.c:63:5:dal_is_rmc_ready	1
+../lib/dal_gps.c:67:5:dal_get_rmc	4
+../lib/dal_gps.c:79:6:processGPSChar	8

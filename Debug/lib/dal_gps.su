@@ -1,0 +1,8 @@
+../lib/dal_gps.c:26:6:initUART	8	static
+../lib/dal_gps.c:33:6:readUART	16	static
+../lib/dal_gps.c:43:6:writeUART	16	static
+../lib/dal_gps.c:48:14:queueLengthUART	4	static
+../lib/dal_gps.c:53:6:HAL_UART_RxCpltCallback	16	static
+../lib/dal_gps.c:63:5:dal_is_rmc_ready	4	static
+../lib/dal_gps.c:67:5:dal_get_rmc	16	static,ignoring_inline_asm
+../lib/dal_gps.c:79:6:processGPSChar	16	static
